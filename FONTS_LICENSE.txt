@@ -1,0 +1,8 @@
+Embedded Fonts License Notice
+=============================
+
+The SVG assets in this package embed subsetted WOFF2 glyphs from:
+1. Noto Sans (Bold / Regular) — SIL Open Font License 1.1 (OFL-1.1)
+2. Liberation Mono (Regular) — SIL Open Font License 1.1 (OFL-1.1)
+
+Both fonts are freely licensed for personal and commercial redistribution under OFL-1.1.
